@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import nbformat, numpy, pandas, statsmodels, matplotlib, seaborn, scipy; print\\('all deps present'\\)\")",
+      "Bash(python -m pip install --quiet nbformat nbclient jupyter_client ipykernel)",
+      "Bash(python -c \"import nbformat, numpy, pandas, statsmodels, matplotlib, seaborn, scipy; print\\('all deps present'\\); import sys; print\\(sys.version\\)\")",
+      "Bash(python _build_notebook.py)",
+      "Bash(python -m jupyter nbconvert --to notebook --execute --inplace cuped_methodology.ipynb)",
+      "Bash(python -m pip install --quiet nbconvert)",
+      "Bash(python -m nbconvert --to notebook --execute --inplace cuped_methodology.ipynb)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
